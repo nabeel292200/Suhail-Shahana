@@ -1,40 +1,40 @@
 window.ROSERAIE_CONFIG = {
   "meta": {
-    "title": "Arsalan & Inaya — Wedding Celebration Invitation · Raat Rani",
-    "description": "You are warmly invited to the Wedding Celebration of Arsalan & Inaya · Saturday, 16 October 2027."
+    "title": "Suhail & Shahana — Wedding Celebration Invitation · Raat Rani",
+    "description": "You are warmly invited to the Wedding Celebration of Dr. Suhail & Dr. Shahana Sherin · Wednesday, 6 January 2027."
   },
   "names": {
-    "groom": "Arsalan",
-    "bride": "Inaya"
+    "groom": "Suhail",
+    "bride": "Shahana"
   },
-  "couple": "Arsalan & Inaya",
-  "monogram": "A & I",
+  "couple": "Suhail & Shahana",
+  "monogram": "S & S",
   "date": {
-    "full": "Saturday, October 16, 2027"
+    "full": "Wednesday, January 6, 2027"
   },
   "hero": {
     "eyebrow": "Wedding Celebration Invitation"
   },
   "invitation": {
-    "message": "With great joy,\nMr. & Mrs. Feroz Ali Khan and Mr. & Mrs. Tariq Hussain\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
+    "message": "With great joy,\nMr. Hamza Kunhimon & Mrs. Laila Hamza and Mr. Shoukkathali & Mrs. Rasiya\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
   },
   "timeline": {
-    "heading": "The Evening",
+    "heading": "The Day",
     "steps": [
       {
-        "time": "7:00 PM",
+        "time": "11:30 AM",
         "label": "Guests Arrive"
       },
       {
-        "time": "7:30 PM",
+        "time": "12:00 PM",
         "label": "Grand Entrance"
       },
       {
-        "time": "8:30 PM",
-        "label": "Dinner"
+        "time": "1:00 PM",
+        "label": "Lunch"
       },
       {
-        "time": "10:30 PM",
+        "time": "3:00 PM",
         "label": "Farewell & Send-off"
       }
     ]
@@ -45,9 +45,9 @@ window.ROSERAIE_CONFIG = {
     "items": [
       {
         "title": "Wedding Celebration",
-        "name": "Taj Falaknuma Palace",
-        "address": "Hyderabad, Telangana, India",
-        "mapHref": "https://www.google.com/maps/search/?api=1&query=Taj%20Falaknuma%20Palace%2C%20Hyderabad%2C%20Telangana%2C%20India",
+        "name": "Rajah Hall Muthuvattoor",
+        "address": "Chavakkad, Thrissur, Kerala, India",
+        "mapHref": "https://www.google.com/maps/place/Rajah+Hall+Muthuvattoor/@10.595622,76.0277921,17z/data=!4m6!3m5!1s0x3ba79467ab05c859:0x9d19ad960bb555c2!8m2!3d10.595622!4d76.030367",
         "image": "./assets/images/venue-v2.webp"
       }
     ]
@@ -55,13 +55,13 @@ window.ROSERAIE_CONFIG = {
   "scratch": {
     "heading": "Save the Date",
     "note": "Scratch to reveal the date",
-    "kicker": "The Wedding Celebration of Arsalan & Inaya",
-    "day": "Saturday",
-    "date": "16 October 2027",
-    "time": "7:00 PM · Taj Falaknuma Palace",
+    "kicker": "The Wedding Celebration of Suhail & Shahana",
+    "day": "Wednesday",
+    "date": "6 January 2027",
+    "time": "12:00 PM · Rajah Hall Muthuvattoor",
     "calendar": "Add to calendar",
-    "startIso": "2027-10-16T19:00:00+05:30",
-    "endIso": "2027-10-16T22:30:00+05:30"
+    "startIso": "2027-01-06T12:00:00+05:30",
+    "endIso": "2027-01-06T15:00:00+05:30"
   },
   "bismillah": {
     "script": "",
@@ -80,7 +80,7 @@ window.ROSERAIE_CONFIG = {
   },
   "countdown": {
     "heading": "Countdown",
-    "targetIso": "2027-10-16T19:00:00+05:30",
+    "targetIso": "2027-01-06T12:00:00+05:30",
     "labels": {
       "days": "Days",
       "hours": "Hours",
@@ -95,7 +95,7 @@ window.ROSERAIE_CONFIG = {
   },
   "rsvp": {
     "heading": "Kindly Reply",
-    "deadline": "By October 9, 2027",
+    "deadline": "By December 30, 2026",
     "nameLabel": "Your name(s)",
     "guestsLabel": "Number of guests",
     "yesText": "Joyfully accepts",
