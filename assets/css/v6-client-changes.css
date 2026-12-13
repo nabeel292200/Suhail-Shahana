@@ -60,3 +60,9 @@
 /* smoother opening video: own GPU layer, no repaint of siblings */
 #cover, #coverCard { contain: paint; }
 #coverVideo { transform: translateZ(0); will-change: transform; backface-visibility: hidden; }
+
+/* envelope paper: monogram logo only */
+.v6-p-logo { display: flex; align-items: center; justify-content: center; gap: calc(var(--u) * 1); color: #8a6a2f; line-height: 1; }
+.v6-p-logo .font-blosta-script { font-size: calc(var(--u) * 14); }
+.v6-p-logo i { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 7); }
+.v6-paper-text .v6-p-rule { width: 38%; margin: calc(var(--u) * 2.2) 0; }

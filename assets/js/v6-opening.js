@@ -17,16 +17,9 @@
     var ov = document.createElement("div");
     ov.className = "v6-paper-text";
     ov.innerHTML =
-      '<p class="v6-p-kicker">Wedding Celebration</p>' +
       '<span class="v6-p-rule"></span>' +
-      '<p class="font-blosta-script v6-p-name">Dr. Suhail</p>' +
-      '<p class="v6-p-amp">&amp;</p>' +
-      '<p class="font-blosta-script v6-p-name">Dr. Shahana</p>' +
-      '<p class="v6-p-date">Wednesday, 6 January 2027</p>' +
-      '<p class="v6-p-time">12:00 PM</p>' +
-      '<p class="v6-p-venue">Rajah Hall Muthuvattoor</p>' +
-      '<p class="v6-p-place">Chavakkad, Thrissur</p>' +
-      '<p class="v6-p-tap">Tap to continue</p>';
+      '<p class="v6-p-logo"><span class="font-blosta-script">S</span><i>&amp;</i><span class="font-blosta-script">S</span></p>' +
+      '<span class="v6-p-rule"></span>';
     card.appendChild(ov);
     requestAnimationFrame(function () { ov.classList.add("v6-in"); });
     card.addEventListener("click", function () { if (ended) release(video); });
