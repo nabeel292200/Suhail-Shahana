@@ -41,7 +41,7 @@
 
 /* text written on the blank paper while the envelope video settles */
 .v6-paper-text { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 33% 21% 31%; text-align: center; color: #7a5a22; pointer-events: none; opacity: 0; transition: opacity .5s ease; --u: min(1vw, .6vh); }
+  padding: 33% 21% 31%; text-align: center; color: #7a5a22; pointer-events: none; opacity: 0; transition: opacity .3s ease; --u: min(1vw, .6vh); }
 .v6-paper-text.v6-in { opacity: 1; }
 .v6-paper-text.v6-out { opacity: 0; transition: opacity .4s ease; }
 .v6-paper-text > * { margin: 0; }
@@ -82,3 +82,9 @@
 .t049 section p:not(.font-blosta-script), .t049 section span:not(.font-blosta-script), .t049 section a, .t049 section button { font-weight: 600; }
 .t049 .rs-hero-text:not(.font-blosta-script) { font-weight: 600; }
 .t049 section .text-\[\#2c2420\]\/60, .t049 section .text-\[\#2c2420\]\/40, .t049 section .text-\[\#2c2420\]\/70 { color: rgba(44,36,32,.8); }
+
+/* hero: names straight, centred, bigger and bolder */
+.t049 .rs-names { rotate: none !important; transform: none !important; text-align: center; width: 100%; padding-inline: 1rem; }
+.t049 .rs-names p { font-family: var(--ff-playfair), Georgia, serif !important; font-style: normal !important; font-weight: 700 !important;
+  font-size: clamp(2.5rem, 11.5vw, 3.6rem); line-height: 1.2; text-align: center; text-shadow: 0 2px 18px rgba(0,0,0,.75); }
+.t049 .rs-names .rs-amp-s { font-style: normal; font-weight: 400; }

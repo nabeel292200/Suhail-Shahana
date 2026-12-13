@@ -29,3 +29,20 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply); else apply();
 })();
+
+/* Hero: put "&" on its own centred line between the two names. */
+(function () {
+  var tries = 0;
+  function fix() {
+    var amp = document.querySelector('.rs-names .rs-amp-s');
+    if (!amp) { if (++tries < 80) setTimeout(fix, 250); return; }
+    if (amp.dataset.v6) return;
+    amp.dataset.v6 = '1';
+    amp.style.display = 'block';
+    amp.style.fontSize = '.55em';
+    amp.style.lineHeight = '1';
+    amp.style.margin = '.1em 0';
+    amp.style.textAlign = 'center';
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fix); else fix();
+})();
