@@ -66,3 +66,8 @@
 .v6-p-logo .font-blosta-script { font-size: calc(var(--u) * 14); }
 .v6-p-logo i { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 7); }
 .v6-paper-text .v6-p-rule { width: 38%; margin: calc(var(--u) * 2.2) 0; }
+
+/* envelope monogram: clear, bold serif instead of the thin script */
+.v6-p-logo { gap: calc(var(--u) * 2.4); }
+.v6-p-logo .font-blosta-script { font-family: var(--ff-amiri), Georgia, serif !important; font-weight: 700; font-size: calc(var(--u) * 21); letter-spacing: 0; text-shadow: 0 1px 0 rgba(255,255,255,.5); }
+.v6-p-logo i { font-family: var(--ff-amiri), Georgia, serif; font-style: normal; font-weight: 400; font-size: calc(var(--u) * 9); }
