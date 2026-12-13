@@ -27,7 +27,7 @@
 .t049 section[data-v6] { padding: 2.5rem 1rem; background-image: none; }
 .v6-page { position: relative; margin: 0 auto; max-width: 22rem; background: #f6ecd9 url(../images/invitation-page.png) 0 0 / 106% 103% no-repeat; min-height: 33rem;
   border-radius: 3px; box-shadow: 0 24px 50px -22px rgba(34,55,45,.55), 0 0 0 5px #22372d; text-align: center; color: #2c2420; }
-.v6-page-in { padding: 8.6rem 3.4rem 8.8rem; display: flex; flex-direction: column; align-items: center; }
+.v6-page-in { padding: 8.4rem 3.4rem 10.6rem; display: flex; flex-direction: column; align-items: center; }
 .v6-mono { font-size: 2rem; line-height: 1; color: #a07c3b; margin: 0 0 .9rem; } .v6-mono i { font-family: var(--ff-cormorant), serif; font-size: 1.2rem; }
 .v6-msg { font-size: .78rem; line-height: 1.9; letter-spacing: .03em; margin: 0 0 .9rem; }
 .v6-rule { display: block; width: 7rem; height: 1px; background: linear-gradient(90deg,transparent,#a07c3b,transparent); margin: .5rem 0 .8rem; }
@@ -41,7 +41,7 @@
 
 /* text written on the blank paper while the envelope video settles */
 .v6-paper-text { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 33% 21% 31%; text-align: center; color: #7a5a22; pointer-events: none; opacity: 0; transition: opacity .9s ease; --u: min(1vw, .6vh); }
+  padding: 33% 21% 31%; text-align: center; color: #7a5a22; pointer-events: none; opacity: 0; transition: opacity .5s ease; --u: min(1vw, .6vh); }
 .v6-paper-text.v6-in { opacity: 1; }
 .v6-paper-text.v6-out { opacity: 0; transition: opacity .4s ease; }
 .v6-paper-text > * { margin: 0; }
@@ -71,3 +71,14 @@
 .v6-p-logo { gap: calc(var(--u) * 2.4); }
 .v6-p-logo .font-blosta-script { font-family: var(--ff-amiri), Georgia, serif !important; font-weight: 700; font-size: calc(var(--u) * 21); letter-spacing: 0; text-shadow: 0 1px 0 rgba(255,255,255,.5); }
 .v6-p-logo i { font-family: var(--ff-amiri), Georgia, serif; font-style: normal; font-weight: 400; font-size: calc(var(--u) * 9); }
+
+/* after the envelope opens: replace the hard-to-read script with a clear, elegant serif */
+.t049 .font-blosta-script:not(.v6-p-logo *) { font-family: var(--ff-playfair), Georgia, serif !important; font-style: italic; font-weight: 600; -webkit-text-stroke: 0; letter-spacing: .01em; }
+.t049 .rs-names p { font-size: clamp(1.9rem, 8.4vw, 2.8rem); line-height: 1.2; }
+.t049 section .font-blosta-script.text-\[2\.6rem\] { font-size: 2.2rem; line-height: 1.2; }
+.t049 .rs-monogram .font-blosta-script, .v6-mono { font-family: var(--ff-playfair), Georgia, serif !important; font-style: normal; font-weight: 700; }
+.v6-name, .v6-amp { font-family: var(--ff-playfair), Georgia, serif !important; font-style: italic; font-weight: 600; }
+.v6-name { font-size: 1.75rem; }
+.t049 section p:not(.font-blosta-script), .t049 section span:not(.font-blosta-script), .t049 section a, .t049 section button { font-weight: 600; }
+.t049 .rs-hero-text:not(.font-blosta-script) { font-weight: 600; }
+.t049 section .text-\[\#2c2420\]\/60, .t049 section .text-\[\#2c2420\]\/40, .t049 section .text-\[\#2c2420\]\/70 { color: rgba(44,36,32,.8); }
