@@ -1,13 +1,13 @@
 window.ROSERAIE_CONFIG = {
   "meta": {
-    "title": "Suhail & Shahana — Wedding Celebration Invitation · Raat Rani",
+    "title": "Dr. Suhail & Dr. Shahana — Wedding Celebration Invitation · Raat Rani",
     "description": "You are warmly invited to the Wedding Celebration of Dr. Suhail & Dr. Shahana Sherin · Wednesday, 6 January 2027."
   },
   "names": {
-    "groom": "Suhail",
-    "bride": "Shahana"
+    "groom": "Dr. Suhail",
+    "bride": "Dr. Shahana"
   },
-  "couple": "Suhail & Shahana",
+  "couple": "Dr. Suhail & Dr. Shahana",
   "monogram": "S & S",
   "date": {
     "full": "Wednesday, January 6, 2027"
@@ -55,7 +55,7 @@ window.ROSERAIE_CONFIG = {
   "scratch": {
     "heading": "Save the Date",
     "note": "Scratch to reveal the date",
-    "kicker": "The Wedding Celebration of Suhail & Shahana",
+    "kicker": "The Wedding Celebration of Dr. Suhail & Dr. Shahana",
     "day": "Wednesday",
     "date": "6 January 2027",
     "time": "12:00 PM · Rajah Hall Muthuvattoor",
@@ -121,7 +121,7 @@ window.ROSERAIE_CONFIG = {
     "coverPoster": "./assets/images/opening-poster-v3.webp",
     "hero": "./assets/images/hero-v2.webp",
     "collageTop": "./assets/images/collage-top-v2.webp",
-    "collageBottom": "./assets/images/collage-bottom-v2.webp",
+    "collageBottom": "./assets/images/couple-hands.png",
     "closing": "./assets/images/closing-v2.webp",
     "ornament": "./assets/images/ornament-v2.webp"
   }

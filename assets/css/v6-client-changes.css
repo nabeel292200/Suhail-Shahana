@@ -1,0 +1,62 @@
+/* v6 — client changes: green-themed backgrounds, hands-holding collage photo, groom/bride captions */
+:root { --g-bg: #e5ecdc; --g-bg-2: #dbe5d0; --g-card: #f3f7ee; --g-deep: #22372d; --g-mid: #5d7254; }
+
+.t049.bg-white { background-color: var(--g-bg); }
+.t049 section.bg-white {
+  background-color: var(--g-bg);
+  background-image:
+    radial-gradient(ellipse at 0 20%, rgba(93,114,84,.16), transparent 50%),
+    radial-gradient(ellipse at 100% 80%, rgba(176,141,87,.12), transparent 45%);
+}
+/* alternate sections slightly deeper for gentle rhythm */
+.t049 section.bg-white:nth-of-type(even) { background-color: var(--g-bg-2); }
+.t049 article.bg-white { background-color: var(--g-card); border-color: rgba(34,55,45,.12); }
+.t049 .rs-monogram { color: var(--g-mid); }
+.t049 section:has(.rs-dua) { background-color: var(--g-bg); }
+
+/* collage: second photo is now the couple holding hands (portrait, cropped to the couple) */
+.t049 img[src*="couple-hands"] {
+  aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 40%;
+}
+
+
+/* hero: longer names ("Dr. Suhail & Dr. Shahana") must fit narrow phones */
+.t049 .rs-names p { font-size: clamp(2rem, 9vw, 3rem); white-space: nowrap; }
+
+/* open-book invitation page */
+.t049 section[data-v6] { padding: 2.5rem 1rem; background-image: none; }
+.v6-page { position: relative; margin: 0 auto; max-width: 22rem; background: #f6ecd9 url(../images/invitation-page.png) 0 0 / 106% 103% no-repeat; min-height: 33rem;
+  border-radius: 3px; box-shadow: 0 24px 50px -22px rgba(34,55,45,.55), 0 0 0 5px #22372d; text-align: center; color: #2c2420; }
+.v6-page-in { padding: 8.6rem 3.4rem 8.8rem; display: flex; flex-direction: column; align-items: center; }
+.v6-mono { font-size: 2rem; line-height: 1; color: #a07c3b; margin: 0 0 .9rem; } .v6-mono i { font-family: var(--ff-cormorant), serif; font-size: 1.2rem; }
+.v6-msg { font-size: .78rem; line-height: 1.9; letter-spacing: .03em; margin: 0 0 .9rem; }
+.v6-rule { display: block; width: 7rem; height: 1px; background: linear-gradient(90deg,transparent,#a07c3b,transparent); margin: .5rem 0 .8rem; }
+.v6-name { font-size: 2rem; line-height: 1.2; color: #8a6a2f; margin: 0; }
+.v6-role { font-size: .55rem; letter-spacing: .4em; text-transform: uppercase; color: #5d7254; margin: .1rem 0 0; }
+.v6-amp { font-size: 1.3rem; color: #a07c3b; margin: .35rem 0; }
+.v6-date { font-size: 1.05rem; font-weight: 600; letter-spacing: .04em; color: #8a6a2f; margin: .3rem 0 0; }
+.v6-time { font-size: .85rem; color: #8a6a2f; margin: .1rem 0 .8rem; }
+.v6-venue { font-size: 1rem; font-weight: 600; color: #8a6a2f; margin: 0; }
+.v6-place { font-size: .85rem; color: #8a6a2f; margin: .1rem 0 0; }
+
+/* text written on the blank paper while the envelope video settles */
+.v6-paper-text { position: absolute; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 33% 21% 31%; text-align: center; color: #7a5a22; pointer-events: none; opacity: 0; transition: opacity .9s ease; --u: min(1vw, .6vh); }
+.v6-paper-text.v6-in { opacity: 1; }
+.v6-paper-text.v6-out { opacity: 0; transition: opacity .4s ease; }
+.v6-paper-text > * { margin: 0; }
+.v6-p-kicker { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 2.9); letter-spacing: .3em; text-transform: uppercase; font-weight: 700; }
+.v6-p-rule { display: block; width: 70%; height: 1px; background: #a07c3b; margin: calc(var(--u) * 1.6) 0; position: relative; }
+.v6-p-rule::after { content: ""; position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; background: #a07c3b; transform: translate(-50%,-50%) rotate(45deg); }
+.v6-p-name { font-size: calc(var(--u) * 8.4); line-height: 1.12; white-space: nowrap; }
+.v6-p-amp { font-family: var(--ff-cormorant), Georgia, serif; font-style: italic; font-size: calc(var(--u) * 5); line-height: 1.1; }
+.v6-p-date { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 4); font-weight: 700; margin-top: calc(var(--u) * 3); }
+.v6-p-time { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 3.4); font-weight: 600; margin-top: .2em; }
+.v6-p-venue { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 4); font-weight: 700; margin-top: calc(var(--u) * 2.6); }
+.v6-p-place { font-family: var(--ff-cormorant), Georgia, serif; font-size: calc(var(--u) * 3.2); font-weight: 600; margin-top: .15em; }
+.v6-in .v6-p-tap { opacity: .6; }
+.v6-p-tap { position: absolute; bottom: 6%; font-family: var(--ff-cormorant), Georgia, serif; font-size: .62rem; letter-spacing: .35em; text-transform: uppercase; opacity: 0; transition: opacity 1s ease 1s; }
+
+/* smoother opening video: own GPU layer, no repaint of siblings */
+#cover, #coverCard { contain: paint; }
+#coverVideo { transform: translateZ(0); will-change: transform; backface-visibility: hidden; }
