@@ -26,7 +26,7 @@
   }
 
   var ended = false;
-  function onTime() { if (this.currentTime >= 0.05) show(this); }
+  function onTime() { if (this.currentTime >= 2.9) show(this); }
   function onEnded() {
     var video = this; ended = true;
     show(video);
